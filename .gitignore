@@ -1,0 +1,17 @@
+# Do not commit Gateway backups, logs, credential files or caches.
+*.gwbk
+*.idb
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

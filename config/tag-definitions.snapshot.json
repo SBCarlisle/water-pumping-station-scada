@@ -1,0 +1,52 @@
+[
+  {
+    "dataType": "Boolean",
+    "defaultValue": false,
+    "name": "AutoMode",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "alarms": [
+      {
+        "mode": "AboveValue",
+        "name": "Tank High",
+        "priority": "High",
+        "setpointA": 90.0
+      }
+    ],
+    "dataType": "Float4",
+    "defaultValue": 50.0,
+    "historicalDeadbandMode": "Off",
+    "historyEnabled": true,
+    "historyMaxAgeUnits": "SEC",
+    "historyProvider": "LabHistory",
+    "historySampleRate": 1,
+    "name": "level",
+    "sampleMode": "Periodic",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Boolean",
+    "defaultValue": false,
+    "name": "ManualRun",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Boolean",
+    "defaultValue": false,
+    "name": "PumpRun",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  },
+  {
+    "dataType": "Boolean",
+    "defaultValue": false,
+    "enabled": true,
+    "name": "SimEnabled",
+    "tagType": "AtomicTag",
+    "valueSource": "memory"
+  }
+]
